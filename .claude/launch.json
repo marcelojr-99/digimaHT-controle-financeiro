@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "controle-financeiro",
+      "runtimeExecutable": "C:\\WINDOWS\\system32\\cmd.exe",
+      "runtimeArgs": ["/c", "C:\\projetos\\simples\\controle-financeiro\\start-server.bat"],
+      "port": 3737
+    }
+  ]
+}

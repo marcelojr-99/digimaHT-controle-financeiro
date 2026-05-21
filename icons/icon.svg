@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="90" fill="#0A0F1E"/>
+  <rect x="4" y="4" width="504" height="504" rx="88" fill="none" stroke="#FFD700" stroke-width="8" opacity="0.6"/>
+  <!-- Diamond shape background -->
+  <polygon points="256,60 430,256 256,430 82,256" fill="none" stroke="#FFD700" stroke-width="3" opacity="0.15"/>
+  <!-- Letter D - main path -->
+  <path d="M 140 140 L 140 372 L 236 372 C 340 372 390 320 390 256 C 390 192 340 140 236 140 Z M 192 192 L 232 192 C 308 192 336 220 336 256 C 336 292 308 320 232 320 L 192 320 Z" fill="#FFD700"/>
+  <!-- Gold accent dots -->
+  <circle cx="390" cy="140" r="18" fill="#FFD700" opacity="0.7"/>
+  <circle cx="122" cy="372" r="11" fill="#FFD700" opacity="0.4"/>
+  <!-- Small decorative line -->
+  <line x1="140" y1="400" x2="372" y2="400" stroke="#FFD700" stroke-width="3" opacity="0.3" stroke-linecap="round"/>
+</svg>
